@@ -1,7 +1,8 @@
 **What we want from the MVP**
 
-* Single installable and deployable package for different platforms
-* 
+* Installable and deployable package for different platforms
+* Ability to scan and map the local network for pen testing purposes
+
 
 **High level list of content for MVP**
 
