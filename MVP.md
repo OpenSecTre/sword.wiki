@@ -1,4 +1,9 @@
-High level list of content for MVP:
+**What we want from the MVP**
+
+* Single installable and deployable package for different platforms
+* 
+
+**High level list of content for MVP**
 
 * Frontend
 * Backend
@@ -10,4 +15,5 @@ High level list of content for MVP:
    * Python
    * Nginx
 * Future licensing
+
 
